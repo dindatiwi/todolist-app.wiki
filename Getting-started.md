@@ -12,3 +12,14 @@ Simply start the app by turn on the live server to the `index.html` file that lo
 <p align="center">
   <img src="https://github.com/dindatiwi/todolist-app/blob/main/pics/appUI.png">
 </p>
+
+### Explanations
+1. Toggle All the active task to _completed_ task
+2. The user input that takes the written task by the user
+3. The task, can be clicked to modify the task
+4. A button to deleted task based on the selected delete button 
+5. The toggle button between active and completed, The check on means the completed task
+6. Strikethrough the task, to indicate completed task
+7. Indicator that tells the active task
+8. Filter buttons to change view based on active or completed task
+9. A button to clear or deleted all the completed tasks
