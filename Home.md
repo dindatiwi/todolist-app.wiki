@@ -10,3 +10,6 @@
 6. [Audit Competitor App](https://github.com/dindatiwi/todolist-app/wiki/6.-Audit-Competitor-App)
 7. [Audits Comparison](https://github.com/dindatiwi/todolist-app/wiki/7.-Audits-Comparison)
 8. [Summary](https://github.com/dindatiwi/todolist-app/wiki/8.-Summary)
+
+### The TodoList App Link [Here](https://dindatiwi.github.io/todolist-app/)
+### The TodoListMe Competitor App Link [Here](http://todolistme.net/)
